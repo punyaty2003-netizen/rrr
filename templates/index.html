@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Boston Housing Price Prediction</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI',sans-serif;
+        }
+
+        body{
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            background:
+            linear-gradient(rgba(0,0,0,0.55),
+            rgba(0,0,0,0.55)),
+            url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1920&q=80');
+
+            background-size:cover;
+            background-position:center;
+        }
+
+        .container{
+            width:90%;
+            max-width:900px;
+            background:white;
+            border-radius:20px;
+            padding:40px;
+            box-shadow:0 10px 40px rgba(0,0,0,0.3);
+        }
+
+        h1{
+            text-align:center;
+            color:#1f2937;
+            margin-bottom:30px;
+        }
+
+        .form-grid{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:15px;
+        }
+
+        .input-group{
+            display:flex;
+            flex-direction:column;
+        }
+
+        label{
+            font-weight:600;
+            margin-bottom:5px;
+            color:#374151;
+        }
+
+        input{
+            padding:12px;
+            border:1px solid #d1d5db;
+            border-radius:10px;
+            font-size:15px;
+        }
+
+        input:focus{
+            outline:none;
+            border-color:#3b82f6;
+        }
+
+        button{
+            width:100%;
+            margin-top:25px;
+            padding:15px;
+            border:none;
+            border-radius:12px;
+            background:linear-gradient(135deg,#2563eb,#7c3aed);
+            color:white;
+            font-size:18px;
+            cursor:pointer;
+            font-weight:bold;
+        }
+
+        button:hover{
+            transform:translateY(-2px);
+        }
+
+        .result{
+            margin-top:20px;
+            text-align:center;
+            padding:15px;
+            background:#f3f4f6;
+            border-radius:12px;
+            font-size:20px;
+            font-weight:bold;
+            color:#059669;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🏠 Boston Housing Price Prediction</h1>
+
+    <form action="/home" method="POST">
+
+        <div class="form-grid">
+
+            <div class="input-group">
+                <label>CRIM</label>
+                <input type="number" step="any" name="CRIM" required>
+            </div>
+
+            <div class="input-group">
+                <label>ZN</label>
+                <input type="text" name="ZN">
+            </div>
+
+            <div class="input-group">
+                <label>INDUS</label>
+                <input type="text" name="INDUS">
+            </div>
+
+            <div class="input-group">
+                <label>CHAS</label>
+                <input type="text" name="CHAS">
+            </div>
+
+            <div class="input-group">
+                <label>NOX</label>
+                <input type="text" name="NOX">
+            </div>
+
+            <div class="input-group">
+                <label>RM</label>
+                <input type="text" name="RM">
+            </div>
+
+            <div class="input-group">
+                <label>AGE</label>
+                <input type="text" name="AGE">
+            </div>
+
+            <div class="input-group">
+                <label>DIS</label>
+                <input type="text" name="DIS">
+            </div>
+
+            <div class="input-group">
+                <label>RAD</label>
+                <input type="text" name="RAD">
+            </div>
+
+            <div class="input-group">
+                <label>TAX</label>
+                <input type="text" name="TAX">
+            </div>
+
+            <div class="input-group">
+                <label>PTRATIO</label>
+                <input type="text" name="PTRATIO">
+            </div>
+
+            <div class="input-group">
+                <label>B</label>
+                <input type="text" name="B">
+            </div>
+
+            <div class="input-group">
+                <label>LSTAT</label>
+                <input type="text" name="LSTAT">
+            </div>
+
+        </div>
+
+        <button type="submit">Predict Price</button>
+
+    </form>
+
+    {% if pred %}
+    <div class="result">
+        Predicted House Price: {{ pred }}
+    </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>

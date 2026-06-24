@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Boston Housing Price Prediction</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/contact.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-building"></i>
+                <span>BostonHomes</span>
+            </div>
+            <div class="nav-menu">
+                <a href="/" class="nav-link">Home</a>
+                <a href="/#about" class="nav-link">About</a>
+                <a href="/#features" class="nav-link">Features</a>
+                <a href="/#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Contact Details Section -->
+    <section class="contact-details">
+        <div class="contact-container">
+            <div class="back-link">
+                <a href="/#contact" class="back-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Home
+                </a>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Email Section -->
+                <div class="contact-card email-card" id="email-section">
+                    <div class="card-icon email-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h2>Email</h2>
+                    <p class="section-description">Get in touch via email for inquiries and support</p>
+                    <div class="contact-detail">
+                        <span class="label">Primary Email:</span>
+                        <a href="mailto:bostonhomes11@gmail.com" class="email-link">bostonhomes11@gmail.com</a>
+                    </div>
+                    <div class="validation-badge">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Valid Email</span>
+                    </div>
+                    <button class="action-btn" onclick="copyToClipboard('bostonhomes11@gmail.com', 'Email copied!')">
+                        <i class="fas fa-copy"></i> Copy Email
+                    </button>
+                </div>
+
+                <!-- Phone Section -->
+                <div class="contact-card phone-card" id="phone-section">
+                    <div class="card-icon phone-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h2>Phone</h2>
+                    <p class="section-description">Call us for immediate assistance</p>
+                    <div class="contact-detail">
+                        <span class="label">Phone Number:</span>
+                        <a href="tel:7019291175" class="phone-link">+91 70192 91175</a>
+                    </div>
+                    <div class="validation-badge">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Valid Number (10 Digits)</span>
+                    </div>
+                    <button class="action-btn" onclick="copyToClipboard('7019291175', 'Phone number copied!')">
+                        <i class="fas fa-copy"></i> Copy Number
+                    </button>
+                </div>
+
+                <!-- Address Section -->
+                <div class="contact-card address-card" id="address-section">
+                    <div class="card-icon address-icon">
+                        <i class="fas fa-map-pin"></i>
+                    </div>
+                    <h2>Address</h2>
+                    <p class="section-description">Visit us at our office location</p>
+                    <div class="contact-detail">
+                        <span class="label">Office Location:</span>
+                        <address class="address-text">Bangaluru, Yalahanka</address>
+                    </div>
+                    <div class="validation-badge">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Valid Address</span>
+                    </div>
+                    <button class="action-btn" onclick="copyToClipboard('Bangaluru, Yalahanka', 'Address copied!')">
+                        <i class="fas fa-copy"></i> Copy Address
+                    </button>
+                </div>
+            </div>
+
+            <!-- Additional Info -->
+            <div class="additional-info">
+                <h3>Contact Information Summary</h3>
+                <table class="info-table">
+                    <tr>
+                        <td class="label-col"><i class="fas fa-envelope"></i> Email</td>
+                        <td>bostonhomes11@gmail.com</td>
+                    </tr>
+                    <tr>
+                        <td class="label-col"><i class="fas fa-phone"></i> Phone</td>
+                        <td>7019291175</td>
+                    </tr>
+                    <tr>
+                        <td class="label-col"><i class="fas fa-map-pin"></i> Address</td>
+                        <td>Bangaluru, Yalahanka</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2024 Boston Housing Price Prediction. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/contact.js"></script>
+</body>
+</html>

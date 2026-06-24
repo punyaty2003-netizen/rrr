@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boston Housing Price Prediction | AI-Powered Real Estate Valuation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/landing.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-building"></i>
+                <span>BostonHomes</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <!-- Left Column -->
+            <div class="hero-left">
+                <div class="hero-content">
+                    <p class="hero-small-heading">AI Powered Real Estate</p>
+                    <h1 class="hero-title">Boston Housing Price Prediction</h1>
+                    <p class="hero-description">Predict the estimated value of a house using Machine Learning by entering property details.</p>
+                    <button class="cta-button">Get Started</button>
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="hero-right">
+                <div class="image-wrapper">
+                    <div class="image-placeholder">
+                        <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Modern house illustration -->
+                            <defs>
+                                <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            
+                            <!-- Sky -->
+                            <rect width="400" height="250" fill="url(#skyGradient)"/>
+                            
+                            <!-- Ground -->
+                            <ellipse cx="200" cy="480" rx="150" ry="30" fill="#90EE90" opacity="0.6"/>
+                            
+                            <!-- House Body -->
+                            <rect x="100" y="250" width="200" height="180" fill="#D4A574" rx="10"/>
+                            
+                            <!-- Roof -->
+                            <polygon points="100,250 200,120 300,250" fill="#8B4513" opacity="0.8"/>
+                            
+                            <!-- Door -->
+                            <rect x="175" y="350" width="50" height="80" fill="#654321" rx="5"/>
+                            <circle cx="220" cy="390" r="3" fill="#FFD700"/>
+                            
+                            <!-- Windows -->
+                            <g fill="#87CEEB" opacity="0.7">
+                                <rect x="125" y="280" width="30" height="30" rx="5"/>
+                                <rect x="245" y="280" width="30" height="30" rx="5"/>
+                                <rect x="125" y="330" width="30" height="30" rx="5"/>
+                                <rect x="245" y="330" width="30" height="30" rx="5"/>
+                            </g>
+                            
+                            <!-- Chimney -->
+                            <rect x="260" y="180" width="20" height="70" fill="#8B4513"/>
+                            <rect x="258" y="175" width="24" height="8" fill="#A0522D"/>
+                        </svg>
+                    </div>
+                    <div class="decorative-blur"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative Elements -->
+        <div class="decoration-dots decoration-dots-1"></div>
+        <div class="decoration-dots decoration-dots-2"></div>
+        <div class="decoration-shape decoration-shape-1"></div>
+        <div class="decoration-shape decoration-shape-2"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <h2 class="section-title">About Our Technology</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>13 Key Features</h3>
+                    <p>Our model analyzes 13 different property and neighborhood features to provide accurate price predictions.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Instant Results</h3>
+                    <p>Get real-time price predictions in milliseconds using advanced machine learning algorithms.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Data Security</h3>
+                    <p>Your data is processed securely and never stored, ensuring complete privacy and protection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="features-container">
+            <h2 class="section-title">Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Location Based</h3>
+                    <p>Proximity to Boston employment centers heavily influences property values.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Property Details</h3>
+                    <p>Room count, building age, and property condition are analyzed thoroughly.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>School Quality</h3>
+                    <p>Student-teacher ratio is factored into the valuation model.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Environmental</h3>
+                    <p>Air quality and noise levels contribute to the final price estimate.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3>Tax Rate Impact</h3>
+                    <p>Property tax rates are considered in the comprehensive analysis.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Demographics</h3>
+                    <p>Population characteristics and socioeconomic data inform predictions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="contact-subtitle">Have questions? We'd love to hear from you.</p>
+            <div class="contact-info">
+                <!-- Email Item -->
+                <div class="contact-item email-item">
+                    <a href="mailto:bostonhomes11@gmail.com" class="contact-link">
+                        <i class="fas fa-envelope"></i>
+                        <div class="contact-text">
+                            <span id="contact-email" class="contact-value">bostonhomes11@gmail.com</span>
+                            <small class="contact-validation" id="email-validation"></small>
+                        </div>
+                    </a>
+                    <span class="tooltip">Send Email</span>
+                </div>
+
+                <!-- Phone Item -->
+                <div class="contact-item phone-item">
+                    <a href="tel:7019291175" class="contact-link">
+                        <i class="fas fa-phone"></i>
+                        <div class="contact-text">
+                            <span id="contact-phone" class="contact-value">7019291175</span>
+                            <small class="contact-validation" id="phone-validation"></small>
+                        </div>
+                    </a>
+                    <span class="tooltip">Call Now</span>
+                </div>
+
+                <!-- Address Item -->
+                <div class="contact-item address-item">
+                    <a href="https://www.google.com/maps/search/Bengaluru+Yelahanka" target="_blank" rel="noopener noreferrer" class="contact-link">
+                        <i class="fas fa-map-pin"></i>
+                        <div class="contact-text">
+                            <span id="contact-address" class="contact-value">Bengaluru, Yelahanka</span>
+                            <small class="contact-validation" id="address-validation"></small>
+                        </div>
+                    </a>
+                    <span class="tooltip">Open in Google Maps</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2024 Boston Housing Price Prediction. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/landing.js"></script>
+</body>
+</html>
